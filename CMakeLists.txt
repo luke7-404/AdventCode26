@@ -16,6 +16,7 @@ set(CMAKE_C_STANDARD 23)
 add_executable(main
     src/main.cpp
     src/Day1.cpp
+    src/Day2.cpp
 )
 target_compile_definitions(main PRIVATE
     DATA_DIR="${CMAKE_CURRENT_SOURCE_DIR}/Data"

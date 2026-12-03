@@ -8,7 +8,8 @@
 
 
   std::vector<int> txt_to_int_array(const char *input);
-  int findID(std::vector<int> &arr);
-
+  std::vector<std::vector<int>> filters(std::vector<int> &arr);
+  int find_MAX_ID(std::vector<int> &arr);
+  int find_MIN_ID(std::vector<int> &arr);
 
 #endif // Day1_HPP
