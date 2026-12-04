@@ -10,7 +10,11 @@ int main() {
     // std::cout << "ID: " << find_MIN_ID(numbers) << std::endl;
 
     //TODO Day 2
-    
+    const char *input = DATA_DIR "/Day2.txt";
+    std::string programIn = getProgram(input);
+    // std::cout << "Debug: " << getProgram(input) << std::endl;
+    // std::cout << "Total Distance: " << getTotalDistance(programIn) << std::endl;
+    std::cout << "Total MAX Distance: " << getTotalMAXDistance(programIn) << std::endl;
 
     return 0;
 }
