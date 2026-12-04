@@ -13,11 +13,9 @@ set(CMAKE_C_STANDARD 23)
 #install library using vcpkg
 #find_package(package name CONFIG REQUIRED)
 
-add_executable(main
-    src/main.cpp
-    src/Day1.cpp
-    src/Day2.cpp
-)
+file(GLOB SOURCES CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/src/*.cpp")
+add_executable(main ${SOURCES})
+    
 target_compile_definitions(main PRIVATE
     DATA_DIR="${CMAKE_CURRENT_SOURCE_DIR}/Data"
 )
